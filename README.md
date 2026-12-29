@@ -38,11 +38,11 @@ If `PROXY_TOKEN` is configured, clients must send `X-Boyzz-Token: <token>` or `A
 
 Run the built-in Node.js tests and syntax check:
 
-\`\`\`bash
+```bash
 npm install
 npm test
 npm run check
-\`\`\`
+```
 
 The tests cover JavaScript syntax and fail-fast validation of malformed route configuration. They do not replace end-to-end testing against the actual BOYZZ VPS inbounds.
 
