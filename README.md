@@ -57,7 +57,7 @@ docker run --rm -p 8080:8080 \
 
 ## Google Cloud Run
 
-The included `cloudbuild.yaml` builds and deploys a service named `boyzz-ws-proxy` to `us-central1`. Change the region if latency testing indicates another region is better.
+The included `cloudbuild.yaml` builds and deploys a service named `boyzz-ws-proxy` to `europe-west1`. Change the region if latency testing indicates another region is better.
 
 Before deployment:
 1. Select the intended Google Cloud project with `gcloud`.
