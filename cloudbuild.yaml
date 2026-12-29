@@ -10,7 +10,7 @@ steps:
       - deploy
       - boyzz-ws-proxy
       - --image=gcr.io/$PROJECT_ID/boyzz-ws-proxy:$COMMIT_SHA
-      - --region=us-central1
+      - --region=europe-west1
       - --platform=managed
       - --port=8080
       - --timeout=3600
